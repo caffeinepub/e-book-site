@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "E-book website project. Users can browse, discover, and access e-books online.",
+  "architectural_notes": [
+    "Web-based e-book site with book listings, detail pages, and search functionality"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-homepage-that-displays-a-hero-banner-a-featured-books-section-4-6-highlighted-titles-and-a-browse-by-genre-section-with-genre-filter-chips-use-react-query-to-fetch-book-data-from-the-backend",
+      "title": "Build a Homepage that displays a hero banner, a 'Featured Books' section (4–6 highlighted titles), and a 'Browse by Genre' section with genre filter chips. Use React Query to fetch book data from the backend.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-e-book-catalog-browse-page-that-lists-all-books-as-cards-in-a-responsive-grid-each-card-shows-the-cover-image-title-author-and-genre-badge-include-a-search-bar-by-title-or-author-and-genre-filter-dropdown-chips-that-query-the-backend-in-real-time",
+      "title": "Build an e-book catalog/browse page that lists all books as cards in a responsive grid. Each card shows the cover image, title, author, and genre badge. Include a search bar (by title or author) and genre filter dropdown/chips that query the backend in real-time.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-book-detail-page-accessible-by-clicking-any-book-card-display-the-cover-image-title-author-genre-published-year-and-a-full-description-include-a-prominent-read-now-or-download-button-that-links-to-the-book-s-readurl-downloadurl",
+      "title": "Build a Book Detail page accessible by clicking any book card. Display the cover image, title, author, genre, published year, and a full description. Include a prominent 'Read Now' or 'Download' button that links to the book's readUrl/downloadUrl.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-warm-literary-visual-theme-throughout-the-app-rich-cream-parchment-backgrounds-deep-forest-green-and-warm-amber-accents-elegant-serif-inspired-typography-for-headings-and-clean-sans-serif-for-body-text-subtle-drop-shadow-book-card-effects-and-a-consistent-top-navigation-bar-with-site-logo-name-and-links-to-home-and-browse",
+      "title": "Apply a warm, literary visual theme throughout the app: rich cream/parchment backgrounds, deep forest green and warm amber accents, elegant serif-inspired typography for headings and clean sans-serif for body text, subtle drop-shadow book-card effects, and a consistent top navigation bar with site logo/name and links to Home and Browse.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "E-book browsing and discovery page with book listings",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Book detail page with description, author, and read/download option",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Search and filter books by title, genre, or author",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Homepage with featured/recommended books",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Create a backend actor that stores a catalog of e-books, each with: id, title, author, genre, coverImageUrl, description, publishedYear, and a downloadUrl or readUrl. Include functions to get all books, get a single book by id, search books by title or author, and filter books by genre.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "E-Book Site",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

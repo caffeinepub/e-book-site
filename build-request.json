@@ -1,0 +1,18 @@
+{
+  "kind": "build_request",
+  "title": "Confirm search bar already exists on Browse page",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Do not duplicate or replace the existing SearchBar component in BrowsePage.tsx"
+  ],
+  "nonGoals": [
+    "Adding a new search bar — one already exists on the Browse page",
+    "Modifying backend search logic",
+    "Adding search to the Homepage or Book Detail page"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

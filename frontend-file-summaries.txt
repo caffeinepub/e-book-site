@@ -1,0 +1,15 @@
+{
+  "frontend/src/index.css": "Global styles with a warm literary OKLCH color system (parchment background, forest green primary, amber accent) and Google Fonts imports for Playfair Display (headings) and Lato (body).",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Playfair Display, Lato), literary color aliases, book-specific box shadows, and a fade-in animation.",
+  "frontend/src/hooks/useQueries.ts": "All React Query hooks for backend operations — getAllBooks, getBook, searchByTitle/Author, filterByGenre, and addBook with cache invalidation.",
+  "frontend/src/lib/seedBooks.ts": "Static seed data array of 12 sample e-books across Fiction, Romance, Sci-Fi, Mystery, and Non-Fiction genres with real Open Library cover URLs.",
+  "frontend/src/components/Layout.tsx": "App shell with sticky nav and footer; all `/browse` links are plain `<Link to=\"/browse\">` with no `search` prop since the route no longer enforces typed search params.",
+  "frontend/src/components/BookCard.tsx": "Reusable book card with cover image, title, author, genre badge, year, hover lift/shadow effect, and navigation to the detail page.",
+  "frontend/src/components/GenreFilterChips.tsx": "Horizontal row of pill-shaped genre filter buttons with active/inactive states in the forest green theme.",
+  "frontend/src/components/SearchBar.tsx": "Controlled search input with a search icon prefix and a clear (×) button, styled with the literary theme.",
+  "frontend/src/components/SeedBooksButton.tsx": "Invisible component that auto-seeds the backend with 12 sample books when the catalog is empty on first load.",
+  "frontend/src/pages/HomePage.tsx": "Homepage with hero, stats, featured books, genre section, and CTA; all `/browse` links are plain `<Link to=\"/browse\">` and genre card links use native `<a href>` with query strings.",
+  "frontend/src/pages/BrowsePage.tsx": "Full catalog page with responsive grid, real-time client-side search/filter, and genre chips; reads the `genre` URL param directly via `URLSearchParams` instead of `useSearch` to avoid typed search param constraints.",
+  "frontend/src/pages/BookDetailPage.tsx": "Book detail page with cover, metadata, description, and Read/Download buttons; back-to-browse links are plain `<Link to=\"/browse\">` with no search prop.",
+  "frontend/src/App.tsx": "TanStack Router setup with root layout, home, browse (no validateSearch to avoid required search params), and book detail routes."
+}
